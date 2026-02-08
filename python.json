@@ -1,0 +1,9 @@
+{
+  "Path Header (Python #)": {
+    "prefix": "pathheader",
+    "body": [
+      "# ${RELATIVE_FILEPATH/(^|.*[\\\\/])src[\\\\/]//}"
+    ],
+    "description": "Insert relative path header, trim up to src/"
+  }
+}
