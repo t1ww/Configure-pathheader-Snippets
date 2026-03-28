@@ -2,7 +2,7 @@
   "Path Header (Lua --)": {
     "prefix": "pathheader",
     "body": [
-      "-- ${RELATIVE_FILEPATH/(^|.*[\\\\/])src[\\\\/]//}"
+      "-- ${RELATIVE_FILEPATH/(^.*[\\\\/])src[\\\\/](.*)/src\\/$2/}"
     ],
     "description": "Insert relative path header, trim up to src/"
   }
